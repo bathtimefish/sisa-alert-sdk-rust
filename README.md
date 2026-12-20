@@ -12,8 +12,10 @@ IoT gateways and monitoring systems to a SISA Situation Unit.
 
 ## Install
 
+Not on crates.io yet; install from GitHub:
+
 ```sh
-cargo add sisa-alert-sdk
+cargo add --git https://github.com/bathtimefish/sisa-alert-sdk-rust --tag v0.1.0 sisa-alert-sdk
 cargo add tokio --features macros,rt-multi-thread
 ```
 

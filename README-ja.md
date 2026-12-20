@@ -12,8 +12,10 @@ English: [README.md](README.md)
 
 ## インストール
 
+crates.io にはまだ登録していません。GitHub から入れてください。
+
 ```sh
-cargo add sisa-alert-sdk
+cargo add --git https://github.com/bathtimefish/sisa-alert-sdk-rust --tag v0.1.0 sisa-alert-sdk
 cargo add tokio --features macros,rt-multi-thread
 ```
 
